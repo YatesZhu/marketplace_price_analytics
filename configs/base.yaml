@@ -1,0 +1,39 @@
+
+project_name: marketplace_price_analytics
+
+site:
+  source_site: public_marketplace
+  base_search_url: "https://public-marketplace.example/search"
+
+crawling:
+  concurrent_requests: 1
+  download_delay_seconds: 5.0
+  randomize_download_delay: true
+  timeout_seconds: 30
+  retry_times: 2
+  autothrottle_enabled: true
+  autothrottle_start_delay: 3.0
+  autothrottle_max_delay: 15.0
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+  save_html_snapshot: true
+  use_playwright_fallback: true
+  page_size: 60
+
+output:
+  raw_dir: "data/raw/listings"
+  html_snapshot_dir: "data/raw/html_snapshot"
+  failed_pages_dir: "data/raw/failed_pages"
+  cleaned_dir: "data/processed/cleaned"
+  quality_dir: "data/processed/quality"
+  mart_dir: "data/processed/mart"
+  monitor_dir: "data/processed/monitor"
+  csv_dir: "data/output/csv"
+  excel_dir: "data/output/excel"
+  charts_dir: "data/output/charts"
+
+history:
+  cleaned_history_file: "data/processed/monitor/cleaned_history.csv"
+
+defaults:
+  currency: "USD"
+  timezone: "America/Los_Angeles"

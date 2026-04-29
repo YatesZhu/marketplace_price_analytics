@@ -1,0 +1,23 @@
+
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+.venv/
+venv/
+data/raw/
+data/processed/
+data/output/
+logs/*.log
+# Runtime and cache artifacts
+__pycache__/
+*.py[cod]
+logs/
+*.log
+
+# Local browser snapshots and failed pages
+data/raw/html_snapshot/
+data/raw/failed_pages/
+
+# Optional large raw exports for public portfolio repos
+# data/raw/listings/

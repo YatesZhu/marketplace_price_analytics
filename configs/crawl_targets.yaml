@@ -1,0 +1,251 @@
+targets:
+- keyword: wireless mouse
+  category: Computer/Tablets & Networking
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: wired mouse
+  category: Computer/Tablets & Networking
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: bluetooth mouse
+  category: Computer/Tablets & Networking
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: ergonomic mouse
+  category: Computer/Tablets & Networking
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: gaming mouse
+  category: Computer/Tablets & Networking
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: mouse pad
+  category: Computer/Tablets & Networking
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: gaming keyboard
+  category: Keyboards & Keypads
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: mechanical keyboard
+  category: Keyboards & Keypads
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: wireless keyboard
+  category: Keyboards & Keypads
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: bluetooth keyboard
+  category: Keyboards & Keypads
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: mini keyboard
+  category: Keyboards & Keypads
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: numeric keypad
+  category: Keyboards & Keypads
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: usb c hub
+  category: Laptop Docking Stations
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: usb hub
+  category: Laptop Docking Stations
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: usb docking station
+  category: Laptop Docking Stations
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: thunderbolt dock
+  category: Laptop Docking Stations
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: laptop stand
+  category: Laptop Accessories
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: laptop cooling pad
+  category: Laptop Accessories
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: laptop charger
+  category: Laptop Power Adapters & Chargers
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: usb c charger laptop
+  category: Laptop Power Adapters & Chargers
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: portable monitor
+  category: Monitors, Projectors & Accs
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: monitor arm
+  category: Monitor Mounts & Stands
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: monitor light bar
+  category: Computer Components & Parts
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: webcam
+  category: Webcams
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: computer microphone
+  category: Microphones & Wireless Systems
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: gaming headset
+  category: Headsets
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: computer speakers
+  category: Computer Speakers
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: external ssd
+  category: Drives, Storage & Blank Media
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: nvme ssd
+  category: Drives, Storage & Blank Media
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: sata ssd
+  category: Drives, Storage & Blank Media
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: external hard drive
+  category: Drives, Storage & Blank Media
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: hard drive enclosure
+  category: Drive Enclosures & Docks
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: usb flash drive
+  category: USB Flash Drives
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: sd card reader
+  category: Drive Adapters
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: pcie wifi card
+  category: Network Cards
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: usb wifi adapter
+  category: Network Cards
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: bluetooth adapter pc
+  category: Network Cards
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: wireless router
+  category: Home Network Wireless Routers
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: network switch gigabit
+  category: Network Switches & Hubs
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: ethernet cable
+  category: Networking Cables & Adapters
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: capture card
+  category: Video Capture & TV Tuner Cards
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: desktop ram ddr4
+  category: Computer Components & Parts
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: laptop ram ddr4 sodimm
+  category: Computer Components & Parts
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: graphics card
+  category: Computer Components & Parts
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: motherboard
+  category: Computer Components & Parts
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: power supply pc
+  category: Computer Components & Parts
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: cpu cooler
+  category: Computer Components & Parts
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: case fan 120mm
+  category: Computer Components & Parts
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: thermal paste
+  category: Computer Components & Parts
+  max_pages: 5
+  sold_only: false
+  sort: best_match
+- keyword: pc controller gamepad
+  category: Video Game Controllers
+  max_pages: 5
+  sold_only: false
+  sort: best_match

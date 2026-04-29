@@ -1,0 +1,19 @@
+
+outlier:
+  method: iqr
+  iqr_multiplier: 1.5
+
+price_buckets:
+  - [0, 20]
+  - [20, 50]
+  - [50, 100]
+  - [100, 200]
+  - [200, 500]
+  - [500, null]
+
+low_price_high_shipping:
+  price_threshold_metric: median
+  shipping_threshold_metric: p75
+
+reporting:
+  top_n: 20

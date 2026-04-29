@@ -1,0 +1,42 @@
+
+fields:
+  - name: product_title
+    type: string
+    required: true
+    description: Product title captured from the search result card.
+  - name: current_price
+    type: string
+    required: false
+    description: Raw price text from the listing card.
+  - name: shipping_cost
+    type: string
+    required: false
+    description: Raw shipping text from the listing card.
+  - name: condition
+    type: string
+    required: false
+    description: Raw item condition text.
+  - name: category
+    type: string
+    required: false
+    description: Category from crawl target or page context.
+  - name: item_url
+    type: string
+    required: true
+    description: Listing URL.
+  - name: item_id
+    type: string
+    required: false
+    description: Parsed public marketplace item identifier.
+  - name: crawl_time
+    type: string
+    required: true
+    description: Crawl timestamp in ISO-8601 format.
+  - name: search_keyword
+    type: string
+    required: true
+    description: Crawl target keyword.
+  - name: crawl_batch_id
+    type: string
+    required: true
+    description: Batch identifier for historical monitoring.

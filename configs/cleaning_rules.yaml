@@ -1,0 +1,41 @@
+
+price_rules:
+  remove_tokens:
+    - "US"
+    - "$"
+    - ","
+  range_strategy: "lower_bound"
+
+shipping_rules:
+  free_tokens:
+    - "free shipping"
+    - "free delivery"
+    - "free"
+  unknown_tokens:
+    - "not specified"
+    - "see details"
+    - "varies"
+
+condition_mapping:
+  new: "New"
+  brand new: "New"
+  new other: "Other / Unknown"
+  open box: "Open box"
+  seller refurbished: "Refurbished"
+  certified refurbished: "Refurbished"
+  excellent - refurbished: "Refurbished"
+  used: "Used"
+  pre-owned: "Used"
+  for parts or not working: "For parts / not working"
+  parts only: "For parts / not working"
+
+url_rules:
+  strip_query_params: true
+
+null_like:
+  - ""
+  - "nan"
+  - "none"
+  - "null"
+  - "n/a"
+  - "na"
